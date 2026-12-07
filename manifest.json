@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/jyourstone/jellyfin-smartlists-plugin/main/images/logo.jpg",
     "versions": [
       {
+        "version": "12.4.0.1",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/jyourstone/jellyfin-smartlists-plugin/releases/download/v12.4.0.1-rc/Jellyfin.Plugin.SmartLists_v12.4.0.1-rc_12.0.0.0.zip",
+        "checksum": "D46FE72DC375852E6090D3C353D7BB0A",
+        "changelog": "Features:\n- New rules \"Available Audio Codecs\" and \"Available Audio Profiles\" find formats such as TrueHD, Dolby Atmos and DTS:X on any audio track.\n- New operators \"is empty\" and \"is not empty\" for text and list fields, to find items with missing metadata, for example movies without a studio.\n\nBug Fixes:\n- A \"matches regex\" rule for an empty value (^$) on Studios and other list fields also matched items that do have a value. Blank entries that Jellyfin stores on some items are now ignored.\n- \"Include episodes within series\" on a Collection name rule now works per rule group:\n  - A list with only slower rules, for example Collection name and Series Name, returned no episodes from a series that did not itself pass the other rules.\n  - With several rule groups, an episode could come in through a group whose collection its series is not in.\n  - A Similar To rule in the group was ignored for these episodes when the list also had a simple rule such as Name. Only episodes of similar series are returned now.\n\nFull changelog: https://jellyfin-smartlists-plugin-preview.dinsten.se/changelog/rc/",
+        "timestamp": "2026-12-07"
+      },
+      {
         "version": "12.3.0.2",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/jyourstone/jellyfin-smartlists-plugin/releases/download/v12.3.0.2-rc/Jellyfin.Plugin.SmartLists_v12.3.0.2-rc_12.0.0.0.zip",
